@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Kuldeep Sharma for internships, freelance, and full-time opportunities." />
+  <title>Contact | Kuldeep Sharma</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="logo">&lt;KuldeepSharma /&gt;</a>
+    <ul id="navMenu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="certifications.html">Certifications</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle theme" aria-pressed="false">◐</button>
+      <button class="hamburger" type="button" aria-label="Toggle menu" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <section>
+    <h2 class="section-title">Get In <span>Touch</span></h2>
+
+    <div class="contact-wrapper">
+      <form class="contact-form" novalidate>
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required />
+          <div class="form-error" aria-live="polite"></div>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          <div class="form-error" aria-live="polite"></div>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="What's this about?" />
+          <div class="form-error" aria-live="polite"></div>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Your message..." required></textarea>
+          <div class="form-error" aria-live="polite"></div>
+        </div>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+      <p class="form-hint">Tip: this opens your default email app with your message ready to send.</p>
+
+      <div class="contact-info">
+        <div class="contact-item">
+          <span>📧</span>
+          <a id="contactEmail" data-email="kuldeepsharma78607860@gmail.com" href="https://mail.google.com/mail/u/0/?view=cm&to=kuldeepsharma78607860%40gmail.com&fs=1&tf=1" target="_blank" rel="noopener noreferrer">kuldeepsharma78607860@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <span>💼</span>
+          <a href="https://www.linkedin.com/in/kuldeep766/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+        <div class="contact-item">
+          <span>🐙</span>
+          <a href="https://github.com/kuldeep265" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Kuldeep Sharma. All rights reserved.</p>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>

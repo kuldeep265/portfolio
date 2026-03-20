@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kuldeep Sharma – Resume</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      font-size: 13px;
+      color: #1a1a1a;
+      background: #fff;
+      padding: 36px 48px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    /* Print button – hidden when printing */
+    .print-bar {
+      text-align: right;
+      margin-bottom: 20px;
+    }
+    .print-bar button {
+      background: #2563eb;
+      color: #fff;
+      border: none;
+      padding: 8px 20px;
+      border-radius: 6px;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    @media print { .print-bar { display: none; } }
+
+    /* Header */
+    .r-name { font-size: 22px; font-weight: 700; letter-spacing: 0.3px; }
+    .r-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 20px;
+      margin-top: 6px;
+      font-size: 12px;
+      color: #444;
+    }
+    .r-links a { color: #2563eb; text-decoration: none; }
+
+    hr { border: none; border-top: 1.5px solid #1a1a1a; margin: 10px 0 6px; }
+
+    /* Section */
+    .sec-title {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 6px;
+    }
+    section { margin-bottom: 12px; }
+
+    /* Skills */
+    .skill-row { display: flex; gap: 4px 0; flex-direction: column; }
+    .skill-row p { line-height: 1.6; }
+    .skill-row span { font-weight: 600; }
+
+    /* Entry (projects, education, training) */
+    .entry { margin-bottom: 8px; }
+    .entry-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    .entry-head .title { font-weight: 700; }
+    .entry-head .date { font-size: 12px; color: #555; white-space: nowrap; }
+    .entry-sub {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: #555;
+      margin-bottom: 3px;
+    }
+    ul { padding-left: 16px; }
+    ul li { line-height: 1.55; margin-bottom: 2px; }
+
+    /* Certs & Achievements */
+    .list-plain { padding-left: 16px; }
+    .list-plain li { line-height: 1.6; margin-bottom: 2px; }
+    .list-plain li span { float: right; color: #555; font-size: 12px; }
+  </style>
+</head>
+<body>
+
+  <div class="print-bar">
+    <button onclick="window.print()">⬇ Download / Print as PDF</button>
+  </div>
+
+  <!-- Header -->
+  <div class="r-name">Kuldeep Sharma</div>
+  <div class="r-links">
+    <a href="https://www.linkedin.com/in/kuldeep766/" target="_blank">linkedin.com/in/kuldeep766</a>
+    <a href="https://github.com/kuldeep265" target="_blank">github.com/kuldeep265</a>
+    <span>kuldeepsharma78607860@gmail.com</span>
+    <span>+91 7898512103</span>
+  </div>
+
+  <hr />
+
+  <!-- Skills -->
+  <section>
+    <div class="sec-title">Skills</div>
+    <div class="skill-row">
+      <p><span>Languages:</span> &nbsp;C++, C, Java, JavaScript, Python</p>
+      <p><span>Tools / Platforms:</span> &nbsp;MongoDB, MySQL, Node.js, Express.js, React.js, Git, Docker, Maven, Postman</p>
+      <p><span>Soft Skills:</span> &nbsp;Problem-Solving, Team Player, Adaptability, Time Management</p>
+    </div>
+  </section>
+
+  <hr />
+
+  <!-- Projects -->
+  <section>
+    <div class="sec-title">Projects</div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="title">Fone-Factory – Mobile Store Web Application</span>
+        <span class="date">Nov' 25</span>
+      </div>
+      <ul>
+        <li>Developed a full-stack e-commerce web application for mobile devices using the MERN stack, enabling users to browse products, view specifications, and place orders through a responsive interface.</li>
+        <li>Integrated secure authentication APIs for user login and session management, along with a payment gateway for safe online transactions.</li>
+        <li>Deployed using Vercel (frontend) and Render (backend), ensuring high availability and real-time order processing.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="title">Farm Fresh – Grocery Delivery Platform</span>
+        <span class="date">Aug' 24</span>
+      </div>
+      <ul>
+        <li>Built an end-to-end grocery delivery service where users can buy everyday products online and choose their delivery time.</li>
+        <li>Engineered with Tailwind CSS, HTML, JS and PHP; supports automated delivery scheduling, real-time slot availability, order management and a product catalogue.</li>
+        <li>Removed scheduling conflicts and improved end-to-end order and delivery flows for better customer accommodation.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="title">Poet Coach – AI Poetry Feedback Chatbot</span>
+        <span class="date">Jun' 24</span>
+      </div>
+      <ul>
+        <li>Created an AI-powered poetry evaluation chatbot using the Gemini Flash API, providing personalized insights and constructive feedback on uploaded poems.</li>
+        <li>Implemented sentiment and style analysis to identify tone, structure, and linguistic patterns.</li>
+        <li>Designed a clean and accessible web interface that improved user interaction flow and engagement.</li>
+      </ul>
+    </div>
+  </section>
+
+  <hr />
+
+  <!-- Training -->
+  <section>
+    <div class="sec-title">Training</div>
+    <div class="entry">
+      <div class="entry-head">
+        <span class="title">Lovely Professional University | Codesmart — Java, C, C++ &amp; Data Structures</span>
+        <span class="date">Jul' 25</span>
+      </div>
+      <ul>
+        <li>Achieved practical training in Java, C and C++, enhancing core programming and DSA concepts.</li>
+        <li>Developed data structures including Array, Linked List, Stack, Queue, Tree, Graphs with 30% greater problem-solving efficiency.</li>
+        <li>Implemented "Ambulance Route Optimizer" using Dijkstra's Algorithm, reducing route selection time by 40% in emergency navigation.</li>
+      </ul>
+    </div>
+  </section>
+
+  <hr />
+
+  <!-- Certificates -->
+  <section>
+    <div class="sec-title">Certificates</div>
+    <ul class="list-plain">
+      <li>The Bits and Bytes of Computer Networking | Coursera <span>Apr' 24</span></li>
+      <li>Master Generative AI and Generative AI Tools | Udemy <span>Mar' 23</span></li>
+      <li>Introduction to Hardware and Operating System | Coursera <span>Mar' 23</span></li>
+    </ul>
+  </section>
+
+  <hr />
+
+  <!-- Achievements -->
+  <section>
+    <div class="sec-title">Achievements</div>
+    <ul class="list-plain">
+      <li>Solved 300+ problems on LeetCode, strengthening skills in data structures and algorithms.</li>
+      <li>Advanced to the third round of Code-a-thon 2.0, demonstrating strong problem-solving and coding abilities.</li>
+    </ul>
+  </section>
+
+  <hr />
+
+  <!-- Education -->
+  <section>
+    <div class="sec-title">Education</div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="title">Lovely Professional University</span>
+        <span class="date">Aug' 23 – Present</span>
+      </div>
+      <div class="entry-sub">
+        <span>Bachelor of Technology – Computer Science and Engineering; CGPA: 7.66</span>
+        <span>Phagwara, Punjab</span>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="title">Excellence School</span>
+        <span class="date">Jun' 21 – Apr' 23</span>
+      </div>
+      <div class="entry-sub">
+        <span>Intermediate – PCM; Percentage: 83.6</span>
+        <span>Gwalior, Madhya-Pradesh</span>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="title">Excellence School</span>
+        <span class="date">Mar' 19 – Apr' 21</span>
+      </div>
+      <div class="entry-sub">
+        <span>Matriculation; Percentage: 88</span>
+        <span>Gwalior, Madhya-Pradesh</span>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

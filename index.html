@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kuldeep Sharma - Full Stack Developer portfolio. Projects, skills, and contact information." />
+  <title>Kuldeep Sharma | Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    /* ── Hero enhancements ── */
+    .home-name {
+      background: linear-gradient(135deg, #fff 30%, var(--primary) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    :root[data-theme="light"] .home-name {
+      background: linear-gradient(135deg, #111827 30%, var(--primary) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+    }
+    .home-role {
+      font-size: 1.15rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .avatar-wrap {
+      width: 160px;
+      height: 160px;
+    }
+    .avatar-placeholder {
+      font-size: 1.6rem;
+    }
+
+    /* ── Stats bar ── */
+    .hero-stats {
+      display: flex;
+      gap: 2rem;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 0.5rem;
+    }
+    .hero-stat {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.15rem;
+    }
+    .hero-stat-num {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--primary);
+      line-height: 1;
+    }
+    .hero-stat-label {
+      font-size: 0.75rem;
+      color: var(--gray);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    .hero-stat-divider {
+      width: 1px;
+      height: 36px;
+      background: rgba(108,99,255,0.25);
+      align-self: center;
+    }
+
+    /* ── About section ── */
+    .home-about {
+      background: radial-gradient(ellipse 80% 40% at 50% 0%, rgba(108,99,255,0.07), transparent 70%);
+    }
+    .glass-card {
+      transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+    }
+    .glass-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 24px 50px rgba(108,99,255,0.18);
+      border-color: rgba(108,99,255,0.28);
+    }
+    .glass-card h3 {
+      font-size: 1rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--primary);
+    }
+    .fact span:last-child,
+    .hobby span:last-child {
+      color: var(--text);
+      font-size: 0.95rem;
+    }
+
+    /* ── CTA buttons ── */
+    .home-cta .btn {
+      box-shadow: 0 0 0 0 rgba(108,99,255,0.5);
+      animation: pulse-btn 2.8s ease-in-out infinite;
+    }
+    @keyframes pulse-btn {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(108,99,255,0.4); }
+      50%       { box-shadow: 0 0 0 10px rgba(108,99,255,0); }
+    }
+
+    /* ── Footer ── */
+    footer {
+      background: linear-gradient(0deg, rgba(108,99,255,0.05), transparent);
+    }
+
+    /* ── Navbar enhancements (index only) ── */
+    nav {
+      background: rgba(10, 10, 20, 0.75);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(108,99,255,0.18);
+      padding: 1rem 5%;
+    }
+    :root[data-theme="light"] nav {
+      background: rgba(246,247,251,0.78);
+    }
+    .logo {
+      font-size: 1.3rem;
+      background: linear-gradient(135deg, #fff 20%, var(--primary) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      letter-spacing: 0.02em;
+    }
+    :root[data-theme="light"] .logo {
+      background: linear-gradient(135deg, #111827 20%, var(--primary) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+    }
+    nav ul a {
+      position: relative;
+      padding-bottom: 3px;
+      font-size: 0.9rem;
+      letter-spacing: 0.03em;
+    }
+    nav ul a::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      border-radius: 999px;
+      background: var(--primary);
+      transition: width 0.3s ease;
+    }
+    nav ul a:hover::after,
+    nav ul a.active::after {
+      width: 100%;
+    }
+    nav ul a:hover,
+    nav ul a.active {
+      color: var(--primary);
+    }
+    .icon-btn {
+      border-radius: 10px;
+      background: rgba(108,99,255,0.08);
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="logo">&lt;KuldeepSharma /&gt;</a>
+    <ul id="navMenu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="certifications.html">Certifications</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle theme" aria-pressed="false">◐</button>
+      <button class="hamburger" type="button" aria-label="Toggle menu" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <section class="home-hero">
+    <canvas id="heroParticles" class="hero-particles" aria-hidden="true"></canvas>
+    <div class="home-hero-inner">
+      <div class="avatar-wrap" aria-label="Profile photo">
+        <img src="assets/myimg.jpn.jpeg" alt="Kuldeep Sharma" style="width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:center top;display:block;" />
+      </div>
+
+      <h1 class="home-name">Kuldeep Sharma</h1>
+      <p class="home-role">Full Stack Developer</p>
+
+      <p class="home-intro">
+        Welcome to my digital playground. I build modern, user-friendly web apps with clean UI and scalable APIs.
+      </p>
+
+      <div class="chip-row" aria-label="Key skills">
+        <span class="chip-pill">React</span>
+        <span class="chip-pill">Node.js</span>
+        <span class="chip-pill">Express</span>
+        <span class="chip-pill">MongoDB</span>
+        <span class="chip-pill">JavaScript</span>
+        <span class="chip-pill">Git</span>
+      </div>
+
+      <div class="hero-stats" aria-label="Quick stats">
+        <div class="hero-stat">
+          <span class="hero-stat-num">5+</span>
+          <span class="hero-stat-label">Projects</span>
+        </div>
+        <div class="hero-stat-divider" aria-hidden="true"></div>
+        <div class="hero-stat">
+          <span class="hero-stat-num">4+</span>
+          <span class="hero-stat-label">Certifications</span>
+        </div>
+        <div class="hero-stat-divider" aria-hidden="true"></div>
+        <div class="hero-stat">
+          <span class="hero-stat-num">MERN</span>
+          <span class="hero-stat-label">Stack</span>
+        </div>
+      </div>
+
+      <div class="home-cta">
+        <a href="projects.html" class="btn">View My Work</a>
+        <a href="contact.html" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="home-about" aria-label="About me section">
+    <h2 class="section-title">About <span>Me</span></h2>
+
+    <div class="about-board">
+      <div class="about-left">
+        <div class="glass-card">
+          <h3>Quick Facts</h3>
+          <div class="facts">
+            <div class="fact"><span class="fact-ico">📍</span><span>India</span></div>
+            <div class="fact"><span class="fact-ico">🎓</span><span>MERN Learner</span></div>
+            <div class="fact"><span class="fact-ico">⚡</span><span>Problem Solver</span></div>
+          </div>
+        </div>
+
+        <div class="glass-card">
+          <h3>When I'm Not Coding</h3>
+          <div class="hobby-list">
+            <div class="hobby"><span>🏋️</span><span>Gym / Fitness</span></div>
+            <div class="hobby"><span>🎵</span><span>Music</span></div>
+            <div class="hobby"><span>📚</span><span>Learning</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-right">
+        <div class="glass-card">
+          <h3>My Journey</h3>
+          <p class="muted">
+            Hello! I'm Kuldeep Sharma, a passionate full-stack developer with a strong interest in transforming ideas into engaging and interactive web experiences. My journey in technology is driven by continuous learning and hands-on experience across the entire development stack.
+          </p>
+          <p class="muted" style="margin-top: 0.75rem;">
+            I specialize in crafting responsive and user-friendly interfaces, designing efficient APIs, and seamlessly integrating databases to build complete and scalable applications.
+          </p>
+          <p class="muted" style="margin-top: 0.75rem;">
+            What drives me is the focus on clean, maintainable code combined with performance and accessibility &mdash; ensuring that every solution I create is fast, inclusive, and reliable. Guided by curiosity and a growth mindset, I am always learning, experimenting, and striving to grow as a developer.
+          </p>
+        </div>
+
+        <div class="glass-card">
+          <h3>My Approach</h3>
+          <p class="muted">
+            I focus on clarity: understand requirements, design a simple solution, build in small steps, and polish the UX.
+            I prefer reusable components, consistent UI patterns, and readable code.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Kuldeep Sharma. All rights reserved.</p>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>

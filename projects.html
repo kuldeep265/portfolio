@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Projects by Kuldeep Sharma - selected work with live demos, source code, and tech stack tags." />
+  <title>Projects | Kuldeep Sharma</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="logo">&lt;KuldeepSharma /&gt;</a>
+    <ul id="navMenu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="certifications.html">Certifications</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle theme" aria-pressed="false">◐</button>
+      <button class="hamburger" type="button" aria-label="Toggle menu" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <section>
+    <h2 class="section-title">My <span>Projects</span></h2>
+
+    <div class="filters" aria-label="Project filters">
+      <div class="filters-row">
+        <div class="search">
+          <input id="projectSearch" type="search" placeholder="Search by title, description, or tech…" aria-label="Search projects" />
+        </div>
+        <div id="projectCount" style="color: var(--gray); font-size: 0.9rem;">0 projects shown</div>
+      </div>
+      <div class="chip-group" role="tablist" aria-label="Filter by tech">
+        <button class="chip active" type="button" data-filter="all">All</button>
+        <button class="chip" type="button" data-filter="mern">MERN</button>
+        <button class="chip" type="button" data-filter="php">PHP</button>
+        <button class="chip" type="button" data-filter="ai">AI</button>
+        <button class="chip" type="button" data-filter="javascript">JavaScript</button>
+      </div>
+    </div>
+
+    <div class="projects-grid projects-showcase" aria-label="Projects list">
+      <article class="project-card project-showcase-card" data-tags="mern,react,node,mongodb,javascript" data-project="fone-factory">
+        <div class="project-shot">
+          <img src="assets/fone-factory.png" alt="Fone Factory project screenshot" loading="lazy" />
+          <div class="shot-badge">MERN</div>
+        </div>
+        <div class="project-info">
+          <h3>Fone Factory</h3>
+          <p>Mobile store (MERN) with filters, Google authentication, and payment gateway integration.</p>
+          <div class="tags">
+            <span class="tag">MongoDB</span>
+            <span class="tag">Express</span>
+            <span class="tag">React</span>
+            <span class="tag">Node.js</span>
+          </div>
+          <ul class="mini-list">
+            <li>Advanced filters + search</li>
+            <li>Google Auth</li>
+            <li>Payments + orders</li>
+          </ul>
+          <div class="project-links">
+            <button class="link-btn" type="button" data-open-project="fone-factory">View Details</button>
+            <a href="https://fonefactory.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Fone Factory Live demo">Live</a>
+            <a href="#" aria-label="Fone Factory GitHub repo">GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card project-showcase-card" data-tags="php,html,css,javascript" data-project="farmfresh">
+        <div class="project-shot">
+          <img src="assets/farmfresh.png" alt="FarmFresh project screenshot" loading="lazy" />
+          <div class="shot-badge">HTML • PHP</div>
+        </div>
+        <div class="project-info">
+          <h3>FarmFresh</h3>
+          <p>Local farmers marketplace built with HTML, CSS, JavaScript, and PHP.</p>
+          <div class="tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">PHP</span>
+          </div>
+          <ul class="mini-list">
+            <li>Product listing + search</li>
+            <li>User-friendly UI</li>
+            <li>Server-side handling (PHP)</li>
+          </ul>
+          <div class="project-links">
+            <button class="link-btn" type="button" data-open-project="farmfresh">View Details</button>
+            <a href="#" aria-label="FarmFresh Live demo">Live</a>
+            <a href="#" aria-label="FarmFresh GitHub repo">GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card project-showcase-card" data-tags="ai,javascript" data-project="gemini-poem-refiner">
+        <div class="project-shot">
+          <img src="assets/poetryai.png" alt="AI Poem Refiner project screenshot" loading="lazy" />
+          <div class="shot-badge">AI</div>
+        </div>
+        <div class="project-info">
+          <h3>AI Chatbot (Poem Refiner)</h3>
+          <p>Gemini 2.0 Flash powered chatbot to refine poems with tone, rhyme, and style suggestions.</p>
+          <div class="tags">
+            <span class="tag">Gemini 2.0 Flash</span>
+            <span class="tag">Prompting</span>
+            <span class="tag">UI</span>
+          </div>
+          <ul class="mini-list">
+            <li>Poem polishing + rewriting</li>
+            <li>Style / tone controls</li>
+            <li>Fast responses (Flash)</li>
+          </ul>
+          <div class="project-links">
+            <button class="link-btn" type="button" data-open-project="gemini-poem-refiner">View Details</button>
+            <a href="#" aria-label="AI Chatbot Live demo">Live</a>
+            <a href="#" aria-label="AI Chatbot GitHub repo">GitHub</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <dialog class="project-modal" id="projectModal" aria-label="Project details dialog">
+      <div class="project-modal-inner">
+        <div class="project-modal-head">
+          <div>
+            <h3 id="projectModalTitle">Project</h3>
+            <p class="muted" id="projectModalSubtitle">Details</p>
+          </div>
+          <button class="icon-btn" type="button" data-close-project aria-label="Close">✕</button>
+        </div>
+        <div class="project-modal-body" id="projectModalBody"></div>
+      </div>
+    </dialog>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Kuldeep Sharma. All rights reserved.</p>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>
