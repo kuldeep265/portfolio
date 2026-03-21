@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kuldeep Sharma achievements - LeetCode streaks, academic excellence, and more." />
+  <title>Achievements | Kuldeep Sharma</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .achieve-list {
+      max-width: 780px;
+      margin: 0 auto;
+      display: grid;
+      gap: 1.25rem;
+    }
+
+    .achieve-item {
+      display: grid;
+      grid-template-columns: 52px 1fr auto;
+      align-items: center;
+      gap: 1rem;
+      padding: 1.25rem 1.5rem;
+      border-radius: 16px;
+      border: 1px solid rgba(108,99,255,0.14);
+      background: linear-gradient(180deg, rgba(108,99,255,0.07), transparent 80%), var(--card-bg);
+      box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+      transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+    }
+
+    .achieve-item:hover {
+      transform: translateY(-4px);
+      border-color: rgba(108,99,255,0.35);
+      box-shadow: 0 16px 40px rgba(108,99,255,0.15);
+    }
+
+    .achieve-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      background: rgba(108,99,255,0.12);
+      border: 1px solid rgba(108,99,255,0.2);
+      font-size: 1.5rem;
+      flex-shrink: 0;
+    }
+
+    .achieve-body {
+      display: grid;
+      gap: 0.3rem;
+    }
+
+    .achieve-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .achieve-desc {
+      font-size: 0.88rem;
+      color: var(--gray);
+      line-height: 1.5;
+    }
+
+    .achieve-date {
+      font-size: 0.82rem;
+      color: var(--primary);
+      font-weight: 600;
+      white-space: nowrap;
+      align-self: flex-start;
+    }
+
+    .achieve-footer {
+      text-align: center;
+      margin-top: 2rem;
+      color: var(--gray);
+      font-size: 0.9rem;
+      font-style: italic;
+    }
+
+    @media (max-width: 600px) {
+      .achieve-item {
+        grid-template-columns: 44px 1fr;
+        grid-template-rows: auto auto;
+      }
+      .achieve-date {
+        grid-column: 2;
+        margin-top: -0.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="logo">&lt;KuldeepSharma /&gt;</a>
+    <ul id="navMenu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="certifications.html">Certifications</a></li>
+      <li><a href="achievements.html" class="active">Achievements</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle theme" aria-pressed="false">◐</button>
+      <button class="hamburger" type="button" aria-label="Toggle menu" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <section>
+    <h2 class="section-title">My <span>Achievements</span></h2>
+
+    <div class="achieve-list" aria-label="Achievements list">
+
+      <div class="achieve-item">
+        <div class="achieve-icon">🔥</div>
+        <div class="achieve-body">
+          <div class="achieve-title">30-Day Streak on LeetCode</div>
+          <div class="achieve-desc">Maintained a 30-day daily problem-solving streak on LeetCode, showcasing consistency and dedication.</div>
+        </div>
+        <div class="achieve-date">February 2026</div>
+      </div>
+
+      <div class="achieve-item">
+        <div class="achieve-icon">💡</div>
+        <div class="achieve-body">
+          <div class="achieve-title">300 LeetCode Questions Solved</div>
+          <div class="achieve-desc">Solved 300 coding questions on LeetCode, strengthening problem-solving and algorithmic thinking.</div>
+        </div>
+        <div class="achieve-date">January 2026</div>
+      </div>
+
+      <div class="achieve-item">
+        <div class="achieve-icon">🚀</div>
+        <div class="achieve-body">
+          <div class="achieve-title">Advanced to Third Round — Code-a-thon 2.0</div>
+          <div class="achieve-desc">Advanced to the third round of Code-a-thon 2.0, demonstrating strong problem-solving and coding abilities.</div>
+        </div>
+        <div class="achieve-date">March 2025</div>
+      </div>
+
+      <div class="achieve-item">
+        <div class="achieve-icon">⭐</div>
+        <div class="achieve-body">
+          <div class="achieve-title">100+ Questions Solved on CodeChef</div>
+          <div class="achieve-desc">Solved over 100 coding questions on CodeChef, building competitive programming skills and consistency.</div>
+        </div>
+        <div class="achieve-date">March 2025</div>
+      </div>
+
+    </div>
+
+    <p class="achieve-footer">More achievements coming soon...</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Kuldeep Sharma. All rights reserved.</p>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>
